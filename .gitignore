@@ -1,0 +1,5 @@
+# 运行产生的临时报告与日志
+*.log
+ascend_env_report_*.txt
+optimize_system_*.log
+docker_run_ascend_*.sh
